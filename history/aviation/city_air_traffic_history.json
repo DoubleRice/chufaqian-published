@@ -110,6 +110,12 @@
         "arrivalsCount": 3027,
         "estimatedSeats": 508536,
         "airInflowScore": 92.9
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 2852,
+        "estimatedSeats": 479136,
+        "airInflowScore": 92.8
       }
     ],
     "广州": [
@@ -166,6 +172,12 @@
         "arrivalsCount": 675,
         "estimatedSeats": 113400,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 675,
+        "estimatedSeats": 113400,
+        "airInflowScore": 93.0
       }
     ],
     "深圳": [
@@ -216,6 +228,12 @@
         "arrivalsCount": 1761,
         "estimatedSeats": 295848,
         "airInflowScore": 92.9
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 1765,
+        "estimatedSeats": 296520,
+        "airInflowScore": 92.8
       }
     ],
     "杭州": [
@@ -260,6 +278,12 @@
         "arrivalsCount": 437,
         "estimatedSeats": 73416,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 437,
+        "estimatedSeats": 73416,
+        "airInflowScore": 92.9
       }
     ],
     "苏州": [
@@ -307,6 +331,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 111,
+        "estimatedSeats": 18648,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 111,
         "estimatedSeats": 18648,
         "airInflowScore": 93.0
@@ -360,6 +390,12 @@
         "arrivalsCount": 858,
         "estimatedSeats": 144144,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 858,
+        "estimatedSeats": 144144,
+        "airInflowScore": 93.0
       }
     ],
     "重庆": [
@@ -407,6 +443,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 422,
+        "estimatedSeats": 70896,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 422,
         "estimatedSeats": 70896,
         "airInflowScore": 93.0
@@ -460,6 +502,12 @@
         "arrivalsCount": 457,
         "estimatedSeats": 76776,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 457,
+        "estimatedSeats": 76776,
+        "airInflowScore": 93.0
       }
     ],
     "厦门": [
@@ -507,6 +555,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 283,
+        "estimatedSeats": 47544,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 283,
         "estimatedSeats": 47544,
         "airInflowScore": 93.0
@@ -560,6 +614,12 @@
         "arrivalsCount": 223,
         "estimatedSeats": 37464,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 223,
+        "estimatedSeats": 37464,
+        "airInflowScore": 93.0
       }
     ],
     "哈尔滨": [
@@ -607,6 +667,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 229,
+        "estimatedSeats": 38472,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 229,
         "estimatedSeats": 38472,
         "airInflowScore": 93.0
@@ -660,6 +726,12 @@
         "arrivalsCount": 11,
         "estimatedSeats": 1848,
         "airInflowScore": 23.5
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 11,
+        "estimatedSeats": 1848,
+        "airInflowScore": 23.5
       }
     ],
     "南京": [
@@ -710,6 +782,12 @@
         "arrivalsCount": 306,
         "estimatedSeats": 51408,
         "airInflowScore": 92.9
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 306,
+        "estimatedSeats": 51408,
+        "airInflowScore": 92.9
       }
     ],
     "武汉": [
@@ -754,6 +832,12 @@
         "arrivalsCount": 286,
         "estimatedSeats": 48048,
         "airInflowScore": 92.9
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 286,
+        "estimatedSeats": 48048,
+        "airInflowScore": 92.9
       }
     ],
     "长沙": [
@@ -795,6 +879,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 251,
+        "estimatedSeats": 42168,
+        "airInflowScore": 92.8
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 251,
         "estimatedSeats": 42168,
         "airInflowScore": 92.8
@@ -848,6 +938,12 @@
         "arrivalsCount": 242,
         "estimatedSeats": 40656,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 242,
+        "estimatedSeats": 40656,
+        "airInflowScore": 93.0
       }
     ],
     "大理": [
@@ -889,6 +985,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 44,
+        "estimatedSeats": 7392,
+        "airInflowScore": 90.8
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 44,
         "estimatedSeats": 7392,
         "airInflowScore": 90.8
@@ -936,6 +1038,12 @@
         "arrivalsCount": 78,
         "estimatedSeats": 13104,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 78,
+        "estimatedSeats": 13104,
+        "airInflowScore": 93.0
       }
     ],
     "桂林": [
@@ -971,6 +1079,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 42,
+        "estimatedSeats": 7056,
+        "airInflowScore": 88.4
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 42,
         "estimatedSeats": 7056,
         "airInflowScore": 88.4
@@ -1018,6 +1132,12 @@
         "arrivalsCount": 21,
         "estimatedSeats": 3528,
         "airInflowScore": 44.3
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 21,
+        "estimatedSeats": 3528,
+        "airInflowScore": 44.3
       }
     ],
     "天津": [
@@ -1059,6 +1179,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 186,
+        "estimatedSeats": 31248,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 186,
         "estimatedSeats": 31248,
         "airInflowScore": 93.0
@@ -1106,6 +1232,12 @@
         "arrivalsCount": 120,
         "estimatedSeats": 20160,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 120,
+        "estimatedSeats": 20160,
+        "airInflowScore": 93.0
       }
     ],
     "太原": [
@@ -1150,6 +1282,12 @@
         "arrivalsCount": 147,
         "estimatedSeats": 24696,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 147,
+        "estimatedSeats": 24696,
+        "airInflowScore": 93.0
       }
     ],
     "呼和浩特": [
@@ -1191,6 +1329,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 131,
+        "estimatedSeats": 22008,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 131,
         "estimatedSeats": 22008,
         "airInflowScore": 93.0
@@ -1244,6 +1388,12 @@
         "arrivalsCount": 221,
         "estimatedSeats": 37128,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 221,
+        "estimatedSeats": 37128,
+        "airInflowScore": 93.0
       }
     ],
     "长春": [
@@ -1291,6 +1441,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 167,
+        "estimatedSeats": 28056,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 167,
         "estimatedSeats": 28056,
         "airInflowScore": 93.0
@@ -1344,6 +1500,12 @@
         "arrivalsCount": 257,
         "estimatedSeats": 43176,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 257,
+        "estimatedSeats": 43176,
+        "airInflowScore": 93.0
       }
     ],
     "南昌": [
@@ -1391,6 +1553,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 119,
+        "estimatedSeats": 19992,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 119,
         "estimatedSeats": 19992,
         "airInflowScore": 93.0
@@ -1444,6 +1612,12 @@
         "arrivalsCount": 163,
         "estimatedSeats": 27384,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 163,
+        "estimatedSeats": 27384,
+        "airInflowScore": 93.0
       }
     ],
     "合肥": [
@@ -1491,6 +1665,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 138,
+        "estimatedSeats": 23184,
+        "airInflowScore": 92.9
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 138,
         "estimatedSeats": 23184,
         "airInflowScore": 92.9
@@ -1544,6 +1724,12 @@
         "arrivalsCount": 166,
         "estimatedSeats": 27888,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 166,
+        "estimatedSeats": 27888,
+        "airInflowScore": 92.9
       }
     ],
     "无锡": [
@@ -1591,6 +1777,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 111,
+        "estimatedSeats": 18648,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 111,
         "estimatedSeats": 18648,
         "airInflowScore": 93.0
@@ -1644,6 +1836,12 @@
         "arrivalsCount": 202,
         "estimatedSeats": 33936,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 202,
+        "estimatedSeats": 33936,
+        "airInflowScore": 93.0
       }
     ],
     "南宁": [
@@ -1691,6 +1889,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 142,
+        "estimatedSeats": 23856,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 142,
         "estimatedSeats": 23856,
         "airInflowScore": 93.0
@@ -1744,6 +1948,12 @@
         "arrivalsCount": 278,
         "estimatedSeats": 46704,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 278,
+        "estimatedSeats": 46704,
+        "airInflowScore": 93.0
       }
     ],
     "兰州": [
@@ -1791,6 +2001,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 148,
+        "estimatedSeats": 24864,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 148,
         "estimatedSeats": 24864,
         "airInflowScore": 93.0
@@ -1844,6 +2060,12 @@
         "arrivalsCount": 54,
         "estimatedSeats": 9072,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 54,
+        "estimatedSeats": 9072,
+        "airInflowScore": 93.0
       }
     ],
     "银川": [
@@ -1891,6 +2113,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 82,
+        "estimatedSeats": 13776,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 82,
         "estimatedSeats": 13776,
         "airInflowScore": 93.0
@@ -1944,6 +2172,12 @@
         "arrivalsCount": 256,
         "estimatedSeats": 43008,
         "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 256,
+        "estimatedSeats": 43008,
+        "airInflowScore": 93.0
       }
     ],
     "拉萨": [
@@ -1991,6 +2225,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 70,
+        "estimatedSeats": 11760,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 70,
         "estimatedSeats": 11760,
         "airInflowScore": 93.0
@@ -2044,6 +2284,12 @@
         "arrivalsCount": 138,
         "estimatedSeats": 23184,
         "airInflowScore": 92.9
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 140,
+        "estimatedSeats": 23520,
+        "airInflowScore": 92.8
       }
     ],
     "洛阳": [
@@ -2094,6 +2340,12 @@
         "arrivalsCount": 17,
         "estimatedSeats": 2856,
         "airInflowScore": 36.3
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 17,
+        "estimatedSeats": 2856,
+        "airInflowScore": 36.3
       }
     ],
     "泉州": [
@@ -2135,6 +2387,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 82,
+        "estimatedSeats": 13776,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 82,
         "estimatedSeats": 13776,
         "airInflowScore": 93.0
@@ -2226,6 +2484,12 @@
         "arrivalsCount": 496,
         "estimatedSeats": 83328,
         "airInflowScore": 92.9
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
+        "arrivalsCount": 496,
+        "estimatedSeats": 83328,
+        "airInflowScore": 92.9
       }
     ],
     "西双版纳": [
@@ -2267,6 +2531,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 104,
+        "estimatedSeats": 17472,
+        "airInflowScore": 92.9
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 104,
         "estimatedSeats": 17472,
         "airInflowScore": 92.9
@@ -2317,6 +2587,12 @@
       },
       {
         "lastUpdatedAt": "2026-12-14T22:38:01Z",
+        "arrivalsCount": 193,
+        "estimatedSeats": 32424,
+        "airInflowScore": 93.0
+      },
+      {
+        "lastUpdatedAt": "2026-12-15T10:38:01Z",
         "arrivalsCount": 193,
         "estimatedSeats": 32424,
         "airInflowScore": 93.0
