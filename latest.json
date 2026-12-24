@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-24T06:38:01.153637+08:00",
-  "generatedAt": "2026-12-23T22:38:01Z",
-  "nextPlannedUpdateAt": "2026-12-24T10:30:00Z",
+  "version": "2026-12-24T18:38:01.600064+08:00",
+  "generatedAt": "2026-12-24T10:38:01Z",
+  "nextPlannedUpdateAt": "2026-12-24T22:30:00Z",
   "environment": "prod",
   "pipelineStatus": {
     "railRefresh": {
@@ -12,7 +12,7 @@
       "successRate": 0.0,
       "source": "rail_refresh_with_playwright.mjs",
       "travelDate": "2026-04-04",
-      "generatedAt": "2026-12-23T22:38:00Z",
+      "generatedAt": "2026-12-24T10:38:01Z",
       "usedFallback": true,
       "message": "rail refresh timed out after 480s"
     },
@@ -44,7 +44,7 @@
             "events": 63.4,
             "aviation": 57.4,
             "rail": 47.4,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 50.4,
             "rawRoad": 48.2,
@@ -150,7 +150,7 @@
               "totals": {
                 "demandScore": 88.55,
                 "capacityPressure": 9.25,
-                "finalIndexRaw": 68.72
+                "finalIndexRaw": 68.73
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -218,7 +218,7 @@
                 "events": 63.4,
                 "aviation": 57.4,
                 "rail": 47.4,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 50.4,
                 "rawRoad": 48.2,
@@ -322,7 +322,7 @@
                 "road": 7.23
               },
               "totals": {
-                "demandScore": 51.23,
+                "demandScore": 51.24,
                 "capacityPressure": 9.25,
                 "finalIndexRaw": 40.74
               },
@@ -472,7 +472,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "北京",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "PEK",
           "PKX"
@@ -484,7 +484,7 @@
         "airInflowScore": 85.4,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -521,7 +521,7 @@
         "cityName": "北京",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "北京南",
           "北京西",
@@ -591,7 +591,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 54.8,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -608,7 +608,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 82.0,
           "railInflowScoreBaseline": 54.8,
           "arrivalsCountPct": 0.0
@@ -627,16 +627,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -644,7 +644,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -679,7 +679,7 @@
             "events": 68.1,
             "aviation": 57.4,
             "rail": 47.9,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 51.0,
             "rawRoad": 48.2,
@@ -853,7 +853,7 @@
                 "events": 68.1,
                 "aviation": 57.4,
                 "rail": 47.9,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 51.0,
                 "rawRoad": 48.2,
@@ -1107,7 +1107,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "上海",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "PVG",
           "SHA"
@@ -1119,7 +1119,7 @@
         "airInflowScore": 85.4,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -1156,7 +1156,7 @@
         "cityName": "上海",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "上海虹桥",
           "上海站",
@@ -1226,11 +1226,11 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 57.0,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
-          "arrivalsCount": 90.6,
+          "arrivalsCount": 90.5,
           "railInflowScore": 58.9
         },
         "deltaVsBaseline7d": {
@@ -1243,7 +1243,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 87.0,
           "railInflowScoreBaseline": 57.0,
           "arrivalsCountPct": 0.0
@@ -1262,16 +1262,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -1279,7 +1279,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -1314,7 +1314,7 @@
             "events": 57.0,
             "aviation": 57.4,
             "rail": 45.1,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 48.0,
             "rawRoad": 48.2,
@@ -1331,9 +1331,9 @@
             "road": 10.41
           },
           "totals": {
-            "demandScore": 70.39,
+            "demandScore": 70.4,
             "capacityPressure": 14.0,
-            "finalIndexRaw": 56.29
+            "finalIndexRaw": 56.3
           },
           "adjustments": {
             "legacyHolidayWeightMultiplier": 1.0,
@@ -1488,7 +1488,7 @@
                 "events": 57.0,
                 "aviation": 57.4,
                 "rail": 45.1,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 48.0,
                 "rawRoad": 48.2,
@@ -1505,9 +1505,9 @@
                 "road": 10.41
               },
               "totals": {
-                "demandScore": 70.39,
+                "demandScore": 70.4,
                 "capacityPressure": 14.0,
-                "finalIndexRaw": 56.29
+                "finalIndexRaw": 56.3
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -1594,7 +1594,7 @@
               "totals": {
                 "demandScore": 50.66,
                 "capacityPressure": 14.0,
-                "finalIndexRaw": 41.49
+                "finalIndexRaw": 41.5
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -1742,7 +1742,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "广州",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "CAN"
         ],
@@ -1753,7 +1753,7 @@
         "airInflowScore": 85.4,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -1790,7 +1790,7 @@
         "cityName": "广州",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "广州南",
           "广州东"
@@ -1859,7 +1859,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 46.8,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -1876,7 +1876,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 61.0,
           "railInflowScoreBaseline": 46.8,
           "arrivalsCountPct": 0.0
@@ -1895,16 +1895,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -1912,7 +1912,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -1947,7 +1947,7 @@
             "events": 56.2,
             "aviation": 57.4,
             "rail": 44.5,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 47.3,
             "rawRoad": 48.2,
@@ -2053,7 +2053,7 @@
               "totals": {
                 "demandScore": 86.68,
                 "capacityPressure": 16.45,
-                "finalIndexRaw": 69.12
+                "finalIndexRaw": 69.13
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -2121,7 +2121,7 @@
                 "events": 56.2,
                 "aviation": 57.4,
                 "rail": 44.5,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 47.3,
                 "rawRoad": 48.2,
@@ -2227,7 +2227,7 @@
               "totals": {
                 "demandScore": 50.14,
                 "capacityPressure": 16.45,
-                "finalIndexRaw": 41.71
+                "finalIndexRaw": 41.72
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -2375,7 +2375,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "深圳",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "SZX"
         ],
@@ -2386,7 +2386,7 @@
         "airInflowScore": 85.4,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -2423,7 +2423,7 @@
         "cityName": "深圳",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "深圳北",
           "福田",
@@ -2493,7 +2493,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 44.6,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -2510,7 +2510,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 55.0,
           "railInflowScoreBaseline": 44.6,
           "arrivalsCountPct": 0.0
@@ -2529,16 +2529,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -2546,7 +2546,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -2581,7 +2581,7 @@
             "events": 53.9,
             "aviation": 57.4,
             "rail": 45.7,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 48.6,
             "rawRoad": 48.2,
@@ -2600,7 +2600,7 @@
           "totals": {
             "demandScore": 70.6,
             "capacityPressure": 22.1,
-            "finalIndexRaw": 58.47
+            "finalIndexRaw": 58.48
           },
           "adjustments": {
             "legacyHolidayWeightMultiplier": 1.0,
@@ -2681,11 +2681,11 @@
                 "weather": 8.71,
                 "events": 5.36,
                 "aviation": 11.05,
-                "rail": 26.24,
+                "rail": 26.25,
                 "road": 10.89
               },
               "totals": {
-                "demandScore": 87.94,
+                "demandScore": 87.95,
                 "capacityPressure": 22.1,
                 "finalIndexRaw": 71.48
               },
@@ -2755,7 +2755,7 @@
                 "events": 53.9,
                 "aviation": 57.4,
                 "rail": 45.7,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 48.6,
                 "rawRoad": 48.2,
@@ -2774,7 +2774,7 @@
               "totals": {
                 "demandScore": 70.6,
                 "capacityPressure": 22.1,
-                "finalIndexRaw": 58.47
+                "finalIndexRaw": 58.48
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -2859,7 +2859,7 @@
                 "road": 6.2
               },
               "totals": {
-                "demandScore": 50.75,
+                "demandScore": 50.76,
                 "capacityPressure": 22.1,
                 "finalIndexRaw": 43.59
               },
@@ -3009,7 +3009,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "杭州",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "HGH"
         ],
@@ -3020,7 +3020,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -3057,7 +3057,7 @@
         "cityName": "杭州",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "杭州东",
           "杭州西"
@@ -3126,7 +3126,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 49.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -3134,8 +3134,8 @@
           "railInflowScore": 51.9
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0468,
-          "railInflowScorePct": -0.0419
+          "arrivalsCountPct": -0.0466,
+          "railInflowScorePct": -0.0417
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -3143,7 +3143,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 68.0,
           "railInflowScoreBaseline": 49.7,
           "arrivalsCountPct": 0.0
@@ -3162,16 +3162,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -3179,7 +3179,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -3214,7 +3214,7 @@
             "events": 49.9,
             "aviation": 57.5,
             "rail": 45.1,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 48.0,
             "rawRoad": 48.2,
@@ -3231,7 +3231,7 @@
             "road": 8.92
           },
           "totals": {
-            "demandScore": 69.12,
+            "demandScore": 69.13,
             "capacityPressure": 30.7,
             "finalIndexRaw": 59.52
           },
@@ -3320,7 +3320,7 @@
               "totals": {
                 "demandScore": 86.24,
                 "capacityPressure": 30.7,
-                "finalIndexRaw": 72.35
+                "finalIndexRaw": 72.36
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -3388,7 +3388,7 @@
                 "events": 49.9,
                 "aviation": 57.5,
                 "rail": 45.1,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 48.0,
                 "rawRoad": 48.2,
@@ -3405,7 +3405,7 @@
                 "road": 8.92
               },
               "totals": {
-                "demandScore": 69.12,
+                "demandScore": 69.13,
                 "capacityPressure": 30.7,
                 "finalIndexRaw": 59.52
               },
@@ -3642,7 +3642,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "苏州",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "WUX"
         ],
@@ -3653,7 +3653,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -3690,7 +3690,7 @@
         "cityName": "苏州",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "苏州站",
           "苏州北",
@@ -3760,7 +3760,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 47.5,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -3768,8 +3768,8 @@
           "railInflowScore": 49.7
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0447,
-          "railInflowScorePct": -0.0438
+          "arrivalsCountPct": -0.0446,
+          "railInflowScorePct": -0.0436
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -3777,7 +3777,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 63.0,
           "railInflowScoreBaseline": 47.5,
           "arrivalsCountPct": 0.0
@@ -3796,16 +3796,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -3813,7 +3813,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -3848,7 +3848,7 @@
             "events": 61.0,
             "aviation": 57.5,
             "rail": 45.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 48.5,
             "rawRoad": 48.2,
@@ -3861,13 +3861,13 @@
             "weather": 6.6,
             "events": 4.88,
             "aviation": 11.49,
-            "rail": 15.94,
+            "rail": 15.95,
             "road": 10.41
           },
           "totals": {
-            "demandScore": 71.36,
+            "demandScore": 71.37,
             "capacityPressure": 18.05,
-            "finalIndexRaw": 58.03
+            "finalIndexRaw": 58.04
           },
           "adjustments": {
             "legacyHolidayWeightMultiplier": 1.0,
@@ -3954,7 +3954,7 @@
               "totals": {
                 "demandScore": 88.63,
                 "capacityPressure": 18.05,
-                "finalIndexRaw": 70.98
+                "finalIndexRaw": 70.99
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -4022,7 +4022,7 @@
                 "events": 61.0,
                 "aviation": 57.5,
                 "rail": 45.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 48.5,
                 "rawRoad": 48.2,
@@ -4035,13 +4035,13 @@
                 "weather": 6.6,
                 "events": 4.88,
                 "aviation": 11.49,
-                "rail": 15.94,
+                "rail": 15.95,
                 "road": 10.41
               },
               "totals": {
-                "demandScore": 71.36,
+                "demandScore": 71.37,
                 "capacityPressure": 18.05,
-                "finalIndexRaw": 58.03
+                "finalIndexRaw": 58.04
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -4108,7 +4108,7 @@
                 "weather": 48.8,
                 "events": 39.3,
                 "aviation": 36.2,
-                "rail": 30.0,
+                "rail": 30.1,
                 "road": 31.8,
                 "rawAviation": 62.4,
                 "rawRail": 48.5,
@@ -4276,7 +4276,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "成都",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "CTU",
           "TFU"
@@ -4288,7 +4288,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -4325,7 +4325,7 @@
         "cityName": "成都",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "成都东",
           "成都南",
@@ -4395,16 +4395,16 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 49.0,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
-          "arrivalsCount": 69.1,
+          "arrivalsCount": 69.0,
           "railInflowScore": 51.1
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0442,
-          "railInflowScorePct": -0.0411
+          "arrivalsCountPct": -0.044,
+          "railInflowScorePct": -0.0409
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -4412,7 +4412,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 66.0,
           "railInflowScoreBaseline": 49.0,
           "arrivalsCountPct": 0.0
@@ -4431,16 +4431,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -4448,7 +4448,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -4483,7 +4483,7 @@
             "events": 58.6,
             "aviation": 57.4,
             "rail": 44.8,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 47.6,
             "rawRoad": 48.2,
@@ -4583,7 +4583,7 @@
                 "weather": 6.92,
                 "events": 5.83,
                 "aviation": 14.73,
-                "rail": 20.0,
+                "rail": 20.01,
                 "road": 12.71
               },
               "totals": {
@@ -4657,7 +4657,7 @@
                 "events": 58.6,
                 "aviation": 57.4,
                 "rail": 44.8,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 47.6,
                 "rawRoad": 48.2,
@@ -4911,7 +4911,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "重庆",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "CKG"
         ],
@@ -4922,7 +4922,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -4959,7 +4959,7 @@
         "cityName": "重庆",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "重庆北",
           "重庆西",
@@ -5029,7 +5029,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 46.1,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -5037,8 +5037,8 @@
           "railInflowScore": 48.2
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0432,
-          "railInflowScorePct": -0.0434
+          "arrivalsCountPct": -0.0431,
+          "railInflowScorePct": -0.0432
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -5046,7 +5046,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 59.0,
           "railInflowScoreBaseline": 46.1,
           "arrivalsCountPct": 0.0
@@ -5065,16 +5065,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -5082,7 +5082,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -5117,7 +5117,7 @@
             "events": 62.6,
             "aviation": 57.5,
             "rail": 45.4,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 48.3,
             "rawRoad": 48.2,
@@ -5136,7 +5136,7 @@
           "totals": {
             "demandScore": 70.32,
             "capacityPressure": 28.35,
-            "finalIndexRaw": 59.82
+            "finalIndexRaw": 59.83
           },
           "adjustments": {
             "legacyHolidayWeightMultiplier": 1.0,
@@ -5221,7 +5221,7 @@
                 "road": 12.71
               },
               "totals": {
-                "demandScore": 87.45,
+                "demandScore": 87.46,
                 "capacityPressure": 28.35,
                 "finalIndexRaw": 72.68
               },
@@ -5291,7 +5291,7 @@
                 "events": 62.6,
                 "aviation": 57.5,
                 "rail": 45.4,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 48.3,
                 "rawRoad": 48.2,
@@ -5310,7 +5310,7 @@
               "totals": {
                 "demandScore": 70.32,
                 "capacityPressure": 28.35,
-                "finalIndexRaw": 59.82
+                "finalIndexRaw": 59.83
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -5545,7 +5545,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "西安",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "XIY"
         ],
@@ -5556,7 +5556,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -5593,7 +5593,7 @@
         "cityName": "西安",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "西安北",
           "西安站"
@@ -5662,7 +5662,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 48.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -5670,8 +5670,8 @@
           "railInflowScore": 50.5
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0442,
-          "railInflowScorePct": -0.0429
+          "arrivalsCountPct": -0.044,
+          "railInflowScorePct": -0.0427
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -5679,7 +5679,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 65.0,
           "railInflowScoreBaseline": 48.3,
           "arrivalsCountPct": 0.0
@@ -5698,16 +5698,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -5715,7 +5715,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -5750,7 +5750,7 @@
             "events": 51.5,
             "aviation": 57.5,
             "rail": 42.4,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 45.2,
             "rawRoad": 48.2,
@@ -5763,13 +5763,13 @@
             "weather": 7.11,
             "events": 4.12,
             "aviation": 11.49,
-            "rail": 14.85,
+            "rail": 14.86,
             "road": 10.41
           },
           "totals": {
             "demandScore": 69.2,
             "capacityPressure": 29.55,
-            "finalIndexRaw": 59.28
+            "finalIndexRaw": 59.29
           },
           "adjustments": {
             "legacyHolidayWeightMultiplier": 1.0,
@@ -5850,7 +5850,7 @@
                 "weather": 8.81,
                 "events": 5.13,
                 "aviation": 14.74,
-                "rail": 18.96,
+                "rail": 18.97,
                 "road": 12.71
               },
               "totals": {
@@ -5924,7 +5924,7 @@
                 "events": 51.5,
                 "aviation": 57.5,
                 "rail": 42.4,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 45.2,
                 "rawRoad": 48.2,
@@ -5937,13 +5937,13 @@
                 "weather": 7.11,
                 "events": 4.12,
                 "aviation": 11.49,
-                "rail": 14.85,
+                "rail": 14.86,
                 "road": 10.41
               },
               "totals": {
                 "demandScore": 69.2,
                 "capacityPressure": 29.55,
-                "finalIndexRaw": 59.28
+                "finalIndexRaw": 59.29
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -6178,7 +6178,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "厦门",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "XMN"
         ],
@@ -6189,7 +6189,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -6226,7 +6226,7 @@
         "cityName": "厦门",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "厦门北",
           "厦门站"
@@ -6295,7 +6295,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -6303,7 +6303,7 @@
           "railInflowScore": 39.6
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0425,
+          "arrivalsCountPct": -0.0423,
           "railInflowScorePct": -0.047
         },
         "historicalComparison": {
@@ -6312,7 +6312,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 34.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -6331,16 +6331,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -6348,7 +6348,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -6383,7 +6383,7 @@
             "events": 47.5,
             "aviation": 57.5,
             "rail": 43.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 46.3,
             "rawRoad": 48.2,
@@ -6402,7 +6402,7 @@
           "totals": {
             "demandScore": 80.01,
             "capacityPressure": 32.4,
-            "finalIndexRaw": 68.1
+            "finalIndexRaw": 68.11
           },
           "adjustments": {
             "legacyHolidayWeightMultiplier": 1.0,
@@ -6557,7 +6557,7 @@
                 "events": 47.5,
                 "aviation": 57.5,
                 "rail": 43.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 46.3,
                 "rawRoad": 48.2,
@@ -6576,7 +6576,7 @@
               "totals": {
                 "demandScore": 80.01,
                 "capacityPressure": 32.4,
-                "finalIndexRaw": 68.1
+                "finalIndexRaw": 68.11
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -6811,7 +6811,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "三亚",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "SYX"
         ],
@@ -6822,7 +6822,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -6859,7 +6859,7 @@
         "cityName": "三亚",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "三亚",
           "亚龙湾"
@@ -6928,7 +6928,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -6945,7 +6945,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 3.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -6964,16 +6964,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -6981,7 +6981,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -7030,10 +7030,10 @@
             "events": 4.44,
             "aviation": 10.57,
             "rail": 13.83,
-            "road": 9.57
+            "road": 9.58
           },
           "totals": {
-            "demandScore": 68.33,
+            "demandScore": 68.32,
             "capacityPressure": 33.85,
             "finalIndexRaw": 59.71
           },
@@ -7102,7 +7102,7 @@
                 "weather": 60.8,
                 "events": 69.0,
                 "aviation": 67.8,
-                "rail": 50.5,
+                "rail": 50.4,
                 "road": 51.4,
                 "rawAviation": 62.4,
                 "rawRail": 45.7,
@@ -7116,7 +7116,7 @@
                 "weather": 6.08,
                 "events": 5.52,
                 "aviation": 13.55,
-                "rail": 17.66,
+                "rail": 17.65,
                 "road": 11.69
               },
               "totals": {
@@ -7204,10 +7204,10 @@
                 "events": 4.44,
                 "aviation": 10.57,
                 "rail": 13.83,
-                "road": 9.57
+                "road": 9.58
               },
               "totals": {
-                "demandScore": 68.33,
+                "demandScore": 68.32,
                 "capacityPressure": 33.85,
                 "finalIndexRaw": 59.71
               },
@@ -7444,7 +7444,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "哈尔滨",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "HRB"
         ],
@@ -7455,7 +7455,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -7492,7 +7492,7 @@
         "cityName": "哈尔滨",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "哈尔滨西",
           "哈尔滨站"
@@ -7561,16 +7561,16 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
           "arrivalsCount": 27.6,
-          "railInflowScore": 38.6
+          "railInflowScore": 38.7
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0229,
-          "railInflowScorePct": -0.0244
+          "arrivalsCountPct": -0.0233,
+          "railInflowScorePct": -0.0247
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -7578,7 +7578,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 27.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -7597,16 +7597,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -7614,7 +7614,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -7750,7 +7750,7 @@
                 "events": 3.15,
                 "aviation": 19.32,
                 "rail": 11.63,
-                "road": 6.24
+                "road": 6.25
               },
               "totals": {
                 "demandScore": 65.78,
@@ -7929,7 +7929,7 @@
               "totals": {
                 "demandScore": 38.15,
                 "capacityPressure": 30.0,
-                "finalIndexRaw": 36.11
+                "finalIndexRaw": 36.12
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -8077,7 +8077,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "敦煌",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "DNH"
         ],
@@ -8088,7 +8088,7 @@
         "airInflowScore": 28.0,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -8125,7 +8125,7 @@
         "cityName": "敦煌",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -8191,7 +8191,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -8199,8 +8199,8 @@
           "railInflowScore": 39.1
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0453,
-          "railInflowScorePct": -0.0364
+          "arrivalsCountPct": -0.045,
+          "railInflowScorePct": -0.0362
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -8208,7 +8208,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -8227,16 +8227,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -8244,7 +8244,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -8296,7 +8296,7 @@
             "road": 8.21
           },
           "totals": {
-            "demandScore": 66.01,
+            "demandScore": 66.02,
             "capacityPressure": 30.0,
             "finalIndexRaw": 57.01
           },
@@ -8379,13 +8379,13 @@
                 "weather": 8.08,
                 "events": 5.28,
                 "aviation": 10.16,
-                "rail": 22.39,
+                "rail": 22.4,
                 "road": 10.02
               },
               "totals": {
-                "demandScore": 81.7,
+                "demandScore": 81.71,
                 "capacityPressure": 30.0,
-                "finalIndexRaw": 68.77
+                "finalIndexRaw": 68.78
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -8470,7 +8470,7 @@
                 "road": 8.21
               },
               "totals": {
-                "demandScore": 66.01,
+                "demandScore": 66.02,
                 "capacityPressure": 30.0,
                 "finalIndexRaw": 57.01
               },
@@ -8707,7 +8707,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "南京",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "NKG"
         ],
@@ -8718,7 +8718,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -8755,7 +8755,7 @@
         "cityName": "南京",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -8821,7 +8821,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -8829,8 +8829,8 @@
           "railInflowScore": 39.1
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0453,
-          "railInflowScorePct": -0.0364
+          "arrivalsCountPct": -0.045,
+          "railInflowScorePct": -0.0362
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -8838,7 +8838,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -8857,16 +8857,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -8874,7 +8874,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -8909,7 +8909,7 @@
             "events": 53.9,
             "aviation": 57.4,
             "rail": 42.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 45.3,
             "rawRoad": 48.2,
@@ -9083,7 +9083,7 @@
                 "events": 53.9,
                 "aviation": 57.4,
                 "rail": 42.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 45.3,
                 "rawRoad": 48.2,
@@ -9187,7 +9187,7 @@
                 "road": 7.23
               },
               "totals": {
-                "demandScore": 49.32,
+                "demandScore": 49.33,
                 "capacityPressure": 30.0,
                 "finalIndexRaw": 44.49
               },
@@ -9337,7 +9337,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "武汉",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "WUH"
         ],
@@ -9348,7 +9348,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -9385,7 +9385,7 @@
         "cityName": "武汉",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -9451,7 +9451,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -9468,7 +9468,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -9487,16 +9487,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -9504,7 +9504,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -9539,7 +9539,7 @@
             "events": 57.0,
             "aviation": 57.4,
             "rail": 42.5,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 45.2,
             "rawRoad": 48.2,
@@ -9558,7 +9558,7 @@
           "totals": {
             "demandScore": 69.3,
             "capacityPressure": 30.0,
-            "finalIndexRaw": 59.47
+            "finalIndexRaw": 59.48
           },
           "adjustments": {
             "legacyHolidayWeightMultiplier": 1.0,
@@ -9713,7 +9713,7 @@
                 "events": 57.0,
                 "aviation": 57.4,
                 "rail": 42.5,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 45.2,
                 "rawRoad": 48.2,
@@ -9732,7 +9732,7 @@
               "totals": {
                 "demandScore": 69.3,
                 "capacityPressure": 30.0,
-                "finalIndexRaw": 59.47
+                "finalIndexRaw": 59.48
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -9967,7 +9967,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "长沙",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "CSX"
         ],
@@ -9978,7 +9978,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -10015,7 +10015,7 @@
         "cityName": "长沙",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -10081,7 +10081,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -10090,7 +10090,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0405,
-          "railInflowScorePct": -0.035
+          "railInflowScorePct": -0.0348
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -10098,7 +10098,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -10117,16 +10117,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -10134,7 +10134,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -10183,7 +10183,7 @@
             "events": 4.06,
             "aviation": 10.57,
             "rail": 13.69,
-            "road": 9.57
+            "road": 9.58
           },
           "totals": {
             "demandScore": 66.02,
@@ -10357,7 +10357,7 @@
                 "events": 4.06,
                 "aviation": 10.57,
                 "rail": 13.69,
-                "road": 9.57
+                "road": 9.58
               },
               "totals": {
                 "demandScore": 66.02,
@@ -10597,7 +10597,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "青岛",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "TAO"
         ],
@@ -10608,7 +10608,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -10645,7 +10645,7 @@
         "cityName": "青岛",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -10711,7 +10711,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -10720,7 +10720,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0392,
-          "railInflowScorePct": -0.0333
+          "railInflowScorePct": -0.0332
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -10728,7 +10728,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -10747,16 +10747,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -10764,7 +10764,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -10813,7 +10813,7 @@
             "events": 4.18,
             "aviation": 10.56,
             "rail": 13.69,
-            "road": 9.57
+            "road": 9.58
           },
           "totals": {
             "demandScore": 66.45,
@@ -10905,7 +10905,7 @@
               "totals": {
                 "demandScore": 82.22,
                 "capacityPressure": 30.0,
-                "finalIndexRaw": 69.16
+                "finalIndexRaw": 69.17
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -10987,7 +10987,7 @@
                 "events": 4.18,
                 "aviation": 10.56,
                 "rail": 13.69,
-                "road": 9.57
+                "road": 9.58
               },
               "totals": {
                 "demandScore": 66.45,
@@ -11227,7 +11227,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "昆明",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "KMG"
         ],
@@ -11238,7 +11238,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -11275,7 +11275,7 @@
         "cityName": "昆明",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -11341,7 +11341,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -11350,7 +11350,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0392,
-          "railInflowScorePct": -0.0333
+          "railInflowScorePct": -0.0332
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -11358,7 +11358,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -11377,16 +11377,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -11394,7 +11394,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -11443,10 +11443,10 @@
             "events": 3.8,
             "aviation": 10.45,
             "rail": 13.69,
-            "road": 9.57
+            "road": 9.58
           },
           "totals": {
-            "demandScore": 65.93,
+            "demandScore": 65.94,
             "capacityPressure": 30.0,
             "finalIndexRaw": 56.95
           },
@@ -11533,7 +11533,7 @@
                 "road": 11.69
               },
               "totals": {
-                "demandScore": 81.61,
+                "demandScore": 81.62,
                 "capacityPressure": 30.0,
                 "finalIndexRaw": 68.71
               },
@@ -11617,10 +11617,10 @@
                 "events": 3.8,
                 "aviation": 10.45,
                 "rail": 13.69,
-                "road": 9.57
+                "road": 9.58
               },
               "totals": {
-                "demandScore": 65.93,
+                "demandScore": 65.94,
                 "capacityPressure": 30.0,
                 "finalIndexRaw": 56.95
               },
@@ -11857,7 +11857,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "大理",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "DLU"
         ],
@@ -11868,7 +11868,7 @@
         "airInflowScore": 83.7,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -11905,7 +11905,7 @@
         "cityName": "大理",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -11971,7 +11971,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -11980,7 +11980,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0392,
-          "railInflowScorePct": -0.0333
+          "railInflowScorePct": -0.0332
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -11988,7 +11988,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -12007,16 +12007,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -12024,7 +12024,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -12073,7 +12073,7 @@
             "events": 3.93,
             "aviation": 10.55,
             "rail": 13.69,
-            "road": 9.57
+            "road": 9.58
           },
           "totals": {
             "demandScore": 66.65,
@@ -12165,7 +12165,7 @@
               "totals": {
                 "demandScore": 82.31,
                 "capacityPressure": 30.0,
-                "finalIndexRaw": 69.23
+                "finalIndexRaw": 69.24
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -12247,7 +12247,7 @@
                 "events": 3.93,
                 "aviation": 10.55,
                 "rail": 13.69,
-                "road": 9.57
+                "road": 9.58
               },
               "totals": {
                 "demandScore": 66.65,
@@ -12487,7 +12487,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "丽江",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "LJG"
         ],
@@ -12498,7 +12498,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -12535,7 +12535,7 @@
         "cityName": "丽江",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -12601,7 +12601,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -12610,7 +12610,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0392,
-          "railInflowScorePct": -0.0333
+          "railInflowScorePct": -0.0332
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -12618,7 +12618,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -12637,16 +12637,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -12654,7 +12654,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -12706,7 +12706,7 @@
             "road": 5.47
           },
           "totals": {
-            "demandScore": 72.04,
+            "demandScore": 72.05,
             "capacityPressure": 30.0,
             "finalIndexRaw": 61.53
           },
@@ -12880,7 +12880,7 @@
                 "road": 5.47
               },
               "totals": {
-                "demandScore": 72.04,
+                "demandScore": 72.05,
                 "capacityPressure": 30.0,
                 "finalIndexRaw": 61.53
               },
@@ -13117,7 +13117,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "西双版纳",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "JHG"
         ],
@@ -13128,7 +13128,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -13165,7 +13165,7 @@
         "cityName": "西双版纳",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -13231,7 +13231,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -13240,7 +13240,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0392,
-          "railInflowScorePct": -0.0333
+          "railInflowScorePct": -0.0332
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -13248,7 +13248,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -13267,16 +13267,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -13284,7 +13284,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -13333,10 +13333,10 @@
             "events": 3.67,
             "aviation": 10.49,
             "rail": 13.69,
-            "road": 9.57
+            "road": 9.58
           },
           "totals": {
-            "demandScore": 65.2,
+            "demandScore": 65.21,
             "capacityPressure": 30.0,
             "finalIndexRaw": 56.4
           },
@@ -13507,10 +13507,10 @@
                 "events": 3.67,
                 "aviation": 10.49,
                 "rail": 13.69,
-                "road": 9.57
+                "road": 9.58
               },
               "totals": {
-                "demandScore": 65.2,
+                "demandScore": 65.21,
                 "capacityPressure": 30.0,
                 "finalIndexRaw": 56.4
               },
@@ -13747,7 +13747,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "桂林",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "KWL"
         ],
@@ -13758,7 +13758,7 @@
         "airInflowScore": 84.4,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -13795,7 +13795,7 @@
         "cityName": "桂林",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -13861,7 +13861,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -13870,7 +13870,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0392,
-          "railInflowScorePct": -0.0333
+          "railInflowScorePct": -0.0332
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -13878,7 +13878,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -13897,16 +13897,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -13914,7 +13914,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -14377,7 +14377,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "张家界",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "DYG"
         ],
@@ -14388,7 +14388,7 @@
         "airInflowScore": 42.3,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -14425,7 +14425,7 @@
         "cityName": "张家界",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [],
         "priorityRoutes": [
           {
@@ -14491,7 +14491,7 @@
         "priorityRouteDeltaScore": 43.0,
         "railInflowScore": 37.7,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -14500,7 +14500,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0392,
-          "railInflowScorePct": -0.0333
+          "railInflowScorePct": -0.0332
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -14508,7 +14508,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 37.7,
           "arrivalsCountPct": 0.0
@@ -14527,16 +14527,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -14544,7 +14544,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -14579,7 +14579,7 @@
             "events": 50.7,
             "aviation": 57.5,
             "rail": 42.9,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 45.6,
             "rawRoad": 48.2,
@@ -14753,7 +14753,7 @@
                 "events": 50.7,
                 "aviation": 57.5,
                 "rail": 42.9,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 45.6,
                 "rawRoad": 48.2,
@@ -14853,7 +14853,7 @@
                 "weather": 4.44,
                 "events": 2.61,
                 "aviation": 7.25,
-                "rail": 9.89,
+                "rail": 9.9,
                 "road": 7.23
               },
               "totals": {
@@ -15007,7 +15007,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "天津",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "TSN"
         ],
@@ -15018,7 +15018,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -15055,7 +15055,7 @@
         "cityName": "天津",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "天津西",
           "天津站",
@@ -15074,7 +15074,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 39.0,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -15082,7 +15082,7 @@
           "railInflowScore": 41.0
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0404,
+          "arrivalsCountPct": -0.0403,
           "railInflowScorePct": -0.0495
         },
         "historicalComparison": {
@@ -15091,7 +15091,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 49.0,
           "railInflowScoreBaseline": 39.0,
           "arrivalsCountPct": 0.0
@@ -15110,16 +15110,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -15127,7 +15127,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -15162,7 +15162,7 @@
             "events": 41.2,
             "aviation": 57.5,
             "rail": 41.7,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.4,
             "rawRoad": 48.2,
@@ -15266,9 +15266,9 @@
                 "road": 12.71
               },
               "totals": {
-                "demandScore": 80.76,
+                "demandScore": 80.77,
                 "capacityPressure": 34.65,
-                "finalIndexRaw": 69.23
+                "finalIndexRaw": 69.24
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -15336,7 +15336,7 @@
                 "events": 41.2,
                 "aviation": 57.5,
                 "rail": 41.7,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.4,
                 "rawRoad": 48.2,
@@ -15590,7 +15590,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "石家庄",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "SJW"
         ],
@@ -15601,7 +15601,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -15638,7 +15638,7 @@
         "cityName": "石家庄",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "石家庄",
           "石家庄东"
@@ -15656,7 +15656,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.6,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -15673,7 +15673,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 38.0,
           "railInflowScoreBaseline": 34.6,
           "arrivalsCountPct": 0.0
@@ -15692,16 +15692,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -15709,7 +15709,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -15744,7 +15744,7 @@
             "events": 42.8,
             "aviation": 57.3,
             "rail": 41.9,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.3,
             "rawRail": 44.6,
             "rawRoad": 48.2,
@@ -15918,7 +15918,7 @@
                 "events": 42.8,
                 "aviation": 57.3,
                 "rail": 41.9,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.3,
                 "rawRail": 44.6,
                 "rawRoad": 48.2,
@@ -16172,7 +16172,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "太原",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "TYN"
         ],
@@ -16183,7 +16183,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -16220,7 +16220,7 @@
         "cityName": "太原",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "太原南",
           "太原"
@@ -16238,7 +16238,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 35.4,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -16255,7 +16255,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 40.0,
           "railInflowScoreBaseline": 35.4,
           "arrivalsCountPct": 0.0
@@ -16274,16 +16274,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -16291,7 +16291,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -16326,7 +16326,7 @@
             "events": 39.6,
             "aviation": 57.5,
             "rail": 41.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.3,
             "rawRoad": 48.2,
@@ -16500,7 +16500,7 @@
                 "events": 39.6,
                 "aviation": 57.5,
                 "rail": 41.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.3,
                 "rawRoad": 48.2,
@@ -16604,7 +16604,7 @@
                 "road": 7.23
               },
               "totals": {
-                "demandScore": 45.28,
+                "demandScore": 45.29,
                 "capacityPressure": 37.9,
                 "finalIndexRaw": 43.44
               },
@@ -16754,7 +16754,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "呼和浩特",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "HET"
         ],
@@ -16765,7 +16765,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -16802,7 +16802,7 @@
         "cityName": "呼和浩特",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "呼和浩特东",
           "呼和浩特"
@@ -16820,7 +16820,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -16837,7 +16837,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 21.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -16856,16 +16856,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -16873,7 +16873,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -16908,7 +16908,7 @@
             "events": 44.4,
             "aviation": 57.5,
             "rail": 42.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 45.3,
             "rawRoad": 48.2,
@@ -17082,7 +17082,7 @@
                 "events": 44.4,
                 "aviation": 57.5,
                 "rail": 42.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 45.3,
                 "rawRoad": 48.2,
@@ -17336,7 +17336,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "沈阳",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "SHE"
         ],
@@ -17347,7 +17347,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -17384,7 +17384,7 @@
         "cityName": "沈阳",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "沈阳北",
           "沈阳",
@@ -17403,7 +17403,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 37.6,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -17420,7 +17420,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 46.0,
           "railInflowScoreBaseline": 37.6,
           "arrivalsCountPct": 0.0
@@ -17439,16 +17439,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -17456,7 +17456,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -17491,7 +17491,7 @@
             "events": 40.4,
             "aviation": 57.4,
             "rail": 41.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 44.2,
             "rawRoad": 48.2,
@@ -17508,7 +17508,7 @@
             "road": 10.41
           },
           "totals": {
-            "demandScore": 63.73,
+            "demandScore": 63.74,
             "capacityPressure": 36.45,
             "finalIndexRaw": 56.91
           },
@@ -17665,7 +17665,7 @@
                 "events": 40.4,
                 "aviation": 57.4,
                 "rail": 41.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 44.2,
                 "rawRoad": 48.2,
@@ -17682,7 +17682,7 @@
                 "road": 10.41
               },
               "totals": {
-                "demandScore": 63.73,
+                "demandScore": 63.74,
                 "capacityPressure": 36.45,
                 "finalIndexRaw": 56.91
               },
@@ -17919,7 +17919,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "长春",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "CGQ"
         ],
@@ -17930,7 +17930,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -17967,7 +17967,7 @@
         "cityName": "长春",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "长春西",
           "长春"
@@ -17985,7 +17985,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -18002,7 +18002,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 36.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -18021,16 +18021,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -18038,7 +18038,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -18073,7 +18073,7 @@
             "events": 45.9,
             "aviation": 57.5,
             "rail": 43.5,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 46.3,
             "rawRoad": 48.2,
@@ -18247,7 +18247,7 @@
                 "events": 45.9,
                 "aviation": 57.5,
                 "rail": 43.5,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 46.3,
                 "rawRoad": 48.2,
@@ -18501,7 +18501,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "济南",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "TNA"
         ],
@@ -18512,7 +18512,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -18549,7 +18549,7 @@
         "cityName": "济南",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "济南西",
           "济南站",
@@ -18568,7 +18568,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 41.2,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -18585,7 +18585,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 55.0,
           "railInflowScoreBaseline": 41.2,
           "arrivalsCountPct": 0.0
@@ -18604,16 +18604,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -18621,7 +18621,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -18656,7 +18656,7 @@
             "events": 47.5,
             "aviation": 57.4,
             "rail": 45.2,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 48.1,
             "rawRoad": 48.2,
@@ -18760,7 +18760,7 @@
                 "road": 10.89
               },
               "totals": {
-                "demandScore": 84.83,
+                "demandScore": 84.84,
                 "capacityPressure": 25.9,
                 "finalIndexRaw": 70.1
               },
@@ -18830,7 +18830,7 @@
                 "events": 47.5,
                 "aviation": 57.4,
                 "rail": 45.2,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 48.1,
                 "rawRoad": 48.2,
@@ -18936,7 +18936,7 @@
               "totals": {
                 "demandScore": 48.61,
                 "capacityPressure": 25.9,
-                "finalIndexRaw": 42.93
+                "finalIndexRaw": 42.94
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -19084,7 +19084,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "郑州",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "CGO"
         ],
@@ -19095,7 +19095,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -19132,7 +19132,7 @@
         "cityName": "郑州",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "郑州东",
           "郑州站",
@@ -19151,7 +19151,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 47.1,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -19168,7 +19168,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 70.0,
           "railInflowScoreBaseline": 47.1,
           "arrivalsCountPct": 0.0
@@ -19187,16 +19187,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -19204,7 +19204,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -19239,7 +19239,7 @@
             "events": 42.0,
             "aviation": 57.5,
             "rail": 41.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.2,
             "rawRoad": 48.2,
@@ -19345,7 +19345,7 @@
               "totals": {
                 "demandScore": 81.36,
                 "capacityPressure": 35.25,
-                "finalIndexRaw": 69.83
+                "finalIndexRaw": 69.84
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -19413,7 +19413,7 @@
                 "events": 42.0,
                 "aviation": 57.5,
                 "rail": 41.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.2,
                 "rawRoad": 48.2,
@@ -19519,7 +19519,7 @@
               "totals": {
                 "demandScore": 46.35,
                 "capacityPressure": 35.25,
-                "finalIndexRaw": 43.57
+                "finalIndexRaw": 43.58
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -19667,7 +19667,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "南昌",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "KHN"
         ],
@@ -19678,7 +19678,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -19715,7 +19715,7 @@
         "cityName": "南昌",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "南昌西",
           "南昌"
@@ -19733,7 +19733,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -19750,7 +19750,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 32.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -19769,16 +19769,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -19786,7 +19786,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -19835,7 +19835,7 @@
             "events": 3.55,
             "aviation": 10.57,
             "rail": 13.49,
-            "road": 9.57
+            "road": 9.58
           },
           "totals": {
             "demandScore": 63.85,
@@ -20009,7 +20009,7 @@
                 "events": 3.55,
                 "aviation": 10.57,
                 "rail": 13.49,
-                "road": 9.57
+                "road": 9.58
               },
               "totals": {
                 "demandScore": 63.85,
@@ -20249,7 +20249,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "福州",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "FOC"
         ],
@@ -20260,7 +20260,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -20297,7 +20297,7 @@
         "cityName": "福州",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "福州",
           "福州南",
@@ -20316,7 +20316,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 35.4,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -20325,7 +20325,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0391,
-          "railInflowScorePct": -0.0568
+          "railInflowScorePct": -0.0567
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -20333,7 +20333,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 40.0,
           "railInflowScoreBaseline": 35.4,
           "arrivalsCountPct": 0.0
@@ -20352,16 +20352,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -20369,7 +20369,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -20404,7 +20404,7 @@
             "events": 42.8,
             "aviation": 57.5,
             "rail": 42.1,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.8,
             "rawRoad": 48.2,
@@ -20421,7 +20421,7 @@
             "road": 10.41
           },
           "totals": {
-            "demandScore": 65.63,
+            "demandScore": 65.64,
             "capacityPressure": 33.6,
             "finalIndexRaw": 57.63
           },
@@ -20578,7 +20578,7 @@
                 "events": 42.8,
                 "aviation": 57.5,
                 "rail": 42.1,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.8,
                 "rawRoad": 48.2,
@@ -20595,7 +20595,7 @@
                 "road": 10.41
               },
               "totals": {
-                "demandScore": 65.63,
+                "demandScore": 65.64,
                 "capacityPressure": 33.6,
                 "finalIndexRaw": 57.63
               },
@@ -20832,7 +20832,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "合肥",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "HFE"
         ],
@@ -20843,7 +20843,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -20880,7 +20880,7 @@
         "cityName": "合肥",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "合肥南",
           "合肥"
@@ -20898,7 +20898,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 36.1,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -20915,7 +20915,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 42.0,
           "railInflowScoreBaseline": 36.1,
           "arrivalsCountPct": 0.0
@@ -20934,16 +20934,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -20951,7 +20951,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -20986,7 +20986,7 @@
             "events": 45.1,
             "aviation": 57.4,
             "rail": 41.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 44.2,
             "rawRoad": 48.2,
@@ -21090,7 +21090,7 @@
                 "road": 12.71
               },
               "totals": {
-                "demandScore": 83.59,
+                "demandScore": 83.6,
                 "capacityPressure": 28.9,
                 "finalIndexRaw": 69.92
               },
@@ -21160,7 +21160,7 @@
                 "events": 45.1,
                 "aviation": 57.4,
                 "rail": 41.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 44.2,
                 "rawRoad": 48.2,
@@ -21414,7 +21414,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "宁波",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "NGB"
         ],
@@ -21425,7 +21425,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -21462,7 +21462,7 @@
         "cityName": "宁波",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "宁波",
           "宁波东"
@@ -21480,7 +21480,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -21488,8 +21488,8 @@
           "railInflowScore": 36.4
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0402,
-          "railInflowScorePct": -0.0572
+          "arrivalsCountPct": -0.0401,
+          "railInflowScorePct": -0.0571
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -21497,7 +21497,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 36.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -21516,16 +21516,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -21533,7 +21533,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -21568,7 +21568,7 @@
             "events": 43.6,
             "aviation": 57.5,
             "rail": 41.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.2,
             "rawRoad": 48.2,
@@ -21674,7 +21674,7 @@
               "totals": {
                 "demandScore": 82.62,
                 "capacityPressure": 32.25,
-                "finalIndexRaw": 70.02
+                "finalIndexRaw": 70.03
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -21742,7 +21742,7 @@
                 "events": 43.6,
                 "aviation": 57.5,
                 "rail": 41.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.2,
                 "rawRoad": 48.2,
@@ -21846,7 +21846,7 @@
                 "road": 6.2
               },
               "totals": {
-                "demandScore": 47.51,
+                "demandScore": 47.52,
                 "capacityPressure": 32.25,
                 "finalIndexRaw": 43.7
               },
@@ -21996,7 +21996,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "无锡",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "WUX"
         ],
@@ -22007,7 +22007,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -22044,7 +22044,7 @@
         "cityName": "无锡",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "无锡东",
           "无锡",
@@ -22063,7 +22063,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -22080,7 +22080,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 34.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -22099,16 +22099,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -22116,7 +22116,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -22151,7 +22151,7 @@
             "events": 45.9,
             "aviation": 57.4,
             "rail": 42.2,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 44.9,
             "rawRoad": 48.2,
@@ -22164,7 +22164,7 @@
             "weather": 6.43,
             "events": 3.67,
             "aviation": 11.48,
-            "rail": 14.76,
+            "rail": 14.77,
             "road": 10.41
           },
           "totals": {
@@ -22255,7 +22255,7 @@
                 "road": 12.71
               },
               "totals": {
-                "demandScore": 83.09,
+                "demandScore": 83.1,
                 "capacityPressure": 32.5,
                 "finalIndexRaw": 70.45
               },
@@ -22325,7 +22325,7 @@
                 "events": 45.9,
                 "aviation": 57.4,
                 "rail": 42.2,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 44.9,
                 "rawRoad": 48.2,
@@ -22338,7 +22338,7 @@
                 "weather": 6.43,
                 "events": 3.67,
                 "aviation": 11.48,
-                "rail": 14.76,
+                "rail": 14.77,
                 "road": 10.41
               },
               "totals": {
@@ -22429,7 +22429,7 @@
                 "road": 7.23
               },
               "totals": {
-                "demandScore": 47.63,
+                "demandScore": 47.64,
                 "capacityPressure": 32.5,
                 "finalIndexRaw": 43.85
               },
@@ -22579,7 +22579,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "贵阳",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "KWE"
         ],
@@ -22590,7 +22590,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -22627,7 +22627,7 @@
         "cityName": "贵阳",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "贵阳北",
           "贵阳东",
@@ -22646,7 +22646,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 36.8,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -22654,8 +22654,8 @@
           "railInflowScore": 39.0
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0427,
-          "railInflowScorePct": -0.0575
+          "arrivalsCountPct": -0.0425,
+          "railInflowScorePct": -0.0573
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -22663,7 +22663,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 44.0,
           "railInflowScoreBaseline": 36.8,
           "arrivalsCountPct": 0.0
@@ -22682,16 +22682,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -22699,7 +22699,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -22734,7 +22734,7 @@
             "events": 42.8,
             "aviation": 57.4,
             "rail": 41.7,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 44.4,
             "rawRoad": 48.2,
@@ -22908,7 +22908,7 @@
                 "events": 42.8,
                 "aviation": 57.4,
                 "rail": 41.7,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 44.4,
                 "rawRoad": 48.2,
@@ -23012,7 +23012,7 @@
                 "road": 7.23
               },
               "totals": {
-                "demandScore": 47.11,
+                "demandScore": 47.12,
                 "capacityPressure": 34.55,
                 "finalIndexRaw": 43.97
               },
@@ -23162,7 +23162,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "南宁",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "NNG"
         ],
@@ -23173,7 +23173,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -23210,7 +23210,7 @@
         "cityName": "南宁",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "南宁东",
           "南宁"
@@ -23228,7 +23228,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -23245,7 +23245,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 27.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -23264,16 +23264,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -23281,7 +23281,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -23316,7 +23316,7 @@
             "events": 43.6,
             "aviation": 57.5,
             "rail": 41.5,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.2,
             "rawRoad": 48.2,
@@ -23490,7 +23490,7 @@
                 "events": 43.6,
                 "aviation": 57.5,
                 "rail": 41.5,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.2,
                 "rawRoad": 48.2,
@@ -23744,7 +23744,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "海口",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "HAK"
         ],
@@ -23755,7 +23755,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -23792,7 +23792,7 @@
         "cityName": "海口",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "海口东",
           "海口"
@@ -23810,7 +23810,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -23819,7 +23819,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": -0.0414,
-          "railInflowScorePct": -0.0368
+          "railInflowScorePct": -0.0367
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -23827,7 +23827,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 17.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -23846,16 +23846,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -23863,7 +23863,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -23898,7 +23898,7 @@
             "events": 38.8,
             "aviation": 57.5,
             "rail": 41.7,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.3,
             "rawRoad": 48.2,
@@ -24004,7 +24004,7 @@
               "totals": {
                 "demandScore": 79.0,
                 "capacityPressure": 38.7,
-                "finalIndexRaw": 68.92
+                "finalIndexRaw": 68.93
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -24072,7 +24072,7 @@
                 "events": 38.8,
                 "aviation": 57.5,
                 "rail": 41.7,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.3,
                 "rawRoad": 48.2,
@@ -24326,7 +24326,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "兰州",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "LHW"
         ],
@@ -24337,7 +24337,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -24374,7 +24374,7 @@
         "cityName": "兰州",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "兰州西",
           "兰州"
@@ -24392,7 +24392,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -24409,7 +24409,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 23.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -24428,16 +24428,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -24445,7 +24445,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -24493,11 +24493,11 @@
             "weather": 4.74,
             "events": 3.04,
             "aviation": 10.61,
-            "rail": 13.47,
-            "road": 9.57
+            "rail": 13.46,
+            "road": 9.58
           },
           "totals": {
-            "demandScore": 59.86,
+            "demandScore": 59.85,
             "capacityPressure": 41.05,
             "finalIndexRaw": 55.15
           },
@@ -24667,11 +24667,11 @@
                 "weather": 4.74,
                 "events": 3.04,
                 "aviation": 10.61,
-                "rail": 13.47,
-                "road": 9.57
+                "rail": 13.46,
+                "road": 9.58
               },
               "totals": {
-                "demandScore": 59.86,
+                "demandScore": 59.85,
                 "capacityPressure": 41.05,
                 "finalIndexRaw": 55.15
               },
@@ -24908,7 +24908,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "西宁",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "XNN"
         ],
@@ -24919,7 +24919,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -24956,7 +24956,7 @@
         "cityName": "西宁",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "西宁"
         ],
@@ -24973,7 +24973,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -24981,8 +24981,8 @@
           "railInflowScore": 35.2
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0299,
-          "railInflowScorePct": -0.0255
+          "arrivalsCountPct": -0.0303,
+          "railInflowScorePct": -0.0258
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -24990,7 +24990,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 13.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -25009,16 +25009,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -25026,7 +25026,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -25061,7 +25061,7 @@
             "events": 37.2,
             "aviation": 57.5,
             "rail": 41.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.2,
             "rawRoad": 48.2,
@@ -25235,7 +25235,7 @@
                 "events": 37.2,
                 "aviation": 57.5,
                 "rail": 41.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.2,
                 "rawRoad": 48.2,
@@ -25341,7 +25341,7 @@
               "totals": {
                 "demandScore": 44.46,
                 "capacityPressure": 40.85,
-                "finalIndexRaw": 43.55
+                "finalIndexRaw": 43.56
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -25489,7 +25489,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "银川",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "INC"
         ],
@@ -25500,7 +25500,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -25537,7 +25537,7 @@
         "cityName": "银川",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "银川"
         ],
@@ -25554,7 +25554,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -25571,7 +25571,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 15.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -25590,16 +25590,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -25607,7 +25607,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -25642,7 +25642,7 @@
             "events": 44.4,
             "aviation": 57.4,
             "rail": 42.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 45.3,
             "rawRoad": 48.2,
@@ -25748,7 +25748,7 @@
               "totals": {
                 "demandScore": 81.16,
                 "capacityPressure": 29.1,
-                "finalIndexRaw": 68.14
+                "finalIndexRaw": 68.15
               },
               "adjustments": {
                 "legacyHolidayWeightMultiplier": 1.0,
@@ -25816,7 +25816,7 @@
                 "events": 44.4,
                 "aviation": 57.4,
                 "rail": 42.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 45.3,
                 "rawRoad": 48.2,
@@ -26070,7 +26070,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "乌鲁木齐",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "URC"
         ],
@@ -26081,7 +26081,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -26118,7 +26118,7 @@
         "cityName": "乌鲁木齐",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "乌鲁木齐",
           "乌鲁木齐南"
@@ -26136,7 +26136,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -26145,7 +26145,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": 0.0,
-          "railInflowScorePct": -0.0255
+          "railInflowScorePct": -0.0258
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -26153,7 +26153,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 3.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -26172,16 +26172,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -26189,7 +26189,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -26328,7 +26328,7 @@
                 "road": 6.68
               },
               "totals": {
-                "demandScore": 83.0,
+                "demandScore": 83.01,
                 "capacityPressure": 40.9,
                 "finalIndexRaw": 72.48
               },
@@ -26652,7 +26652,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "拉萨",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "LXA"
         ],
@@ -26663,7 +26663,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -26700,7 +26700,7 @@
         "cityName": "拉萨",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "拉萨"
         ],
@@ -26717,7 +26717,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -26726,7 +26726,7 @@
         },
         "deltaVsBaseline7d": {
           "arrivalsCountPct": 0.0,
-          "railInflowScorePct": -0.0255
+          "railInflowScorePct": -0.0258
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -26734,7 +26734,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 3.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -26753,16 +26753,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -26770,7 +26770,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -26805,7 +26805,7 @@
             "events": 45.9,
             "aviation": 57.5,
             "rail": 41.6,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.5,
             "rawRail": 44.3,
             "rawRoad": 48.2,
@@ -26979,7 +26979,7 @@
                 "events": 45.9,
                 "aviation": 57.5,
                 "rail": 41.6,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.5,
                 "rawRail": 44.3,
                 "rawRoad": 48.2,
@@ -27233,7 +27233,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "珠海",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "ZUH"
         ],
@@ -27244,7 +27244,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -27281,7 +27281,7 @@
         "cityName": "珠海",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "珠海",
           "珠海北"
@@ -27299,7 +27299,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -27316,7 +27316,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 19.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -27335,16 +27335,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -27352,7 +27352,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -27404,7 +27404,7 @@
             "road": 7.67
           },
           "totals": {
-            "demandScore": 58.81,
+            "demandScore": 58.82,
             "capacityPressure": 30.2,
             "finalIndexRaw": 51.66
           },
@@ -27487,7 +27487,7 @@
                 "weather": 7.45,
                 "events": 4.81,
                 "aviation": 6.48,
-                "rail": 20.43,
+                "rail": 20.44,
                 "road": 9.37
               },
               "totals": {
@@ -27578,7 +27578,7 @@
                 "road": 7.67
               },
               "totals": {
-                "demandScore": 58.81,
+                "demandScore": 58.82,
                 "capacityPressure": 30.2,
                 "finalIndexRaw": 51.66
               },
@@ -27665,7 +27665,7 @@
                 "road": 5.33
               },
               "totals": {
-                "demandScore": 43.13,
+                "demandScore": 43.14,
                 "capacityPressure": 30.2,
                 "finalIndexRaw": 39.9
               },
@@ -27815,7 +27815,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "洛阳",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "LYA"
         ],
@@ -27826,7 +27826,7 @@
         "airInflowScore": 29.9,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -27863,7 +27863,7 @@
         "cityName": "洛阳",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "洛阳龙门",
           "洛阳"
@@ -27881,7 +27881,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -27889,8 +27889,8 @@
           "railInflowScore": 36.4
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0474,
-          "railInflowScorePct": -0.0566
+          "arrivalsCountPct": -0.0471,
+          "railInflowScorePct": -0.0564
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -27898,7 +27898,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 32.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -27917,16 +27917,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -27934,7 +27934,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -27983,7 +27983,7 @@
             "events": 3.61,
             "aviation": 10.57,
             "rail": 13.4,
-            "road": 9.57
+            "road": 9.58
           },
           "totals": {
             "demandScore": 64.2,
@@ -28157,7 +28157,7 @@
                 "events": 3.61,
                 "aviation": 10.57,
                 "rail": 13.4,
-                "road": 9.57
+                "road": 9.58
               },
               "totals": {
                 "demandScore": 64.2,
@@ -28397,7 +28397,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "泉州",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "JJN"
         ],
@@ -28408,7 +28408,7 @@
         "airInflowScore": 85.6,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -28445,7 +28445,7 @@
         "cityName": "泉州",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "泉州",
           "泉州东",
@@ -28464,7 +28464,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -28481,7 +28481,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 25.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -28500,16 +28500,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -28517,7 +28517,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -28552,7 +28552,7 @@
             "events": 42.0,
             "aviation": 57.4,
             "rail": 41.5,
-            "road": 45.7,
+            "road": 45.8,
             "rawAviation": 62.4,
             "rawRail": 44.2,
             "rawRoad": 48.2,
@@ -28652,11 +28652,11 @@
                 "weather": 8.39,
                 "events": 4.18,
                 "aviation": 11.05,
-                "rail": 23.84,
+                "rail": 23.85,
                 "road": 10.89
               },
               "totals": {
-                "demandScore": 82.31,
+                "demandScore": 82.32,
                 "capacityPressure": 33.8,
                 "finalIndexRaw": 70.19
               },
@@ -28726,7 +28726,7 @@
                 "events": 42.0,
                 "aviation": 57.4,
                 "rail": 41.5,
-                "road": 45.7,
+                "road": 45.8,
                 "rawAviation": 62.4,
                 "rawRail": 44.2,
                 "rawRoad": 48.2,
@@ -28980,7 +28980,7 @@
       ],
       "aviationSnapshot": {
         "cityName": "嘉兴",
-        "date": "2026-12-23T22:38:01Z",
+        "date": "2026-12-24T10:38:01Z",
         "airportIATACodes": [
           "HGH"
         ],
@@ -28991,7 +28991,7 @@
         "airInflowScore": 85.5,
         "source": "stored_history_baseline",
         "mode": "stored_history_baseline",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "aviationTrend": {
         "baselineSource": "stored_history",
@@ -29028,7 +29028,7 @@
         "cityName": "嘉兴",
         "provider": "12306（配置骨架）",
         "source": "fallback_skeleton",
-        "queryDate": "2026-12-23T22:38:01Z",
+        "queryDate": "2026-12-24T10:38:01Z",
         "stationNames": [
           "嘉兴南",
           "嘉兴"
@@ -29046,7 +29046,7 @@
         "priorityRouteDeltaScore": 35.8,
         "railInflowScore": 34.3,
         "summary": "当前为城市级高铁重点客源线路配置骨架，已为每个城市预置代表性出发地与站点编码，后续逐条替换为 12306 真实余票与时段压力。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "railTrend": {
         "baseline7d": {
@@ -29054,7 +29054,7 @@
           "railInflowScore": 35.9
         },
         "deltaVsBaseline7d": {
-          "arrivalsCountPct": -0.0419,
+          "arrivalsCountPct": -0.0418,
           "railInflowScorePct": -0.044
         },
         "historicalComparison": {
@@ -29063,7 +29063,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "arrivalsCountBaseline": 28.0,
           "railInflowScoreBaseline": 34.3,
           "arrivalsCountPct": 0.0
@@ -29082,16 +29082,16 @@
         "etaInflationRatio": 0.3024,
         "roadInflowScore": 46.7,
         "summary": "当前为城市入口/周边路况估算骨架，后续可替换为高德/百度实时路况。",
-        "lastUpdatedAt": "2026-12-23T22:38:01Z"
+        "lastUpdatedAt": "2026-12-24T10:38:01Z"
       },
       "roadTrend": {
         "baseline7d": {
           "roadInflowScore": 48.2,
-          "congestionRatio": 0.2994
+          "congestionRatio": 0.2992
         },
         "deltaVsBaseline7d": {
-          "roadInflowScorePct": -0.031,
-          "congestionRatioPct": -0.0649
+          "roadInflowScorePct": -0.0307,
+          "congestionRatioPct": -0.0642
         },
         "historicalComparison": {
           "sampleWindowDays": 60,
@@ -29099,7 +29099,7 @@
           "historicalPercentile": 0.5
         },
         "vsHolidayBaseline": {
-          "sampleCount": 40,
+          "sampleCount": 41,
           "roadInflowScoreBaseline": 46.7,
           "congestionRatioBaseline": 0.28,
           "roadInflowScorePct": 0.0
@@ -29110,5 +29110,5 @@
       }
     }
   ],
-  "snapshotPath": "published/snapshots/latest-2026-12-24T06-38-01.153637+08-00.json"
+  "snapshotPath": "published/snapshots/latest-2026-12-24T18-38-01.600064+08-00.json"
 }
